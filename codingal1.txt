@@ -1,0 +1,2 @@
+HII, my name is harshini and im shocked to see how easy file handling is!!!
+ hi, this content for appending.
